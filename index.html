@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ed">
+  <title>陳鈺晴｜個人介紹</title>
+  <style>
+    :root{--paper:#f7f3ed;--ink:#25231f;--muted:#777168;--accent:#d66d50;--line:#ded8ce}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.7}
+    .wrap{width:min(1040px,calc(100% - 40px));margin:auto}
+    header{display:flex;justify-content:space-between;align-items:center;padding:26px 0;border-bottom:1px solid var(--line)}
+    .brand{font-weight:800;letter-spacing:.12em}
+    nav a{color:var(--muted);text-decoration:none;margin-left:24px;font-size:.92rem}
+    nav a:hover{color:var(--accent)}
+    .hero{min-height:74vh;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:48px;padding:70px 0}
+    .eyebrow{color:var(--accent);font-size:.82rem;letter-spacing:.22em;font-weight:700}
+    h1{font-size:clamp(3.2rem,8vw,6.6rem);line-height:1.08;letter-spacing:-.06em;margin:18px 0}
+    h1 span{color:var(--accent)}
+    .intro{font-size:1.12rem;color:var(--muted);max-width:480px}
+    .pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:7px 15px;margin:24px 8px 0 0;font-size:.88rem}
+    .art{position:relative;min-height:390px;display:grid;place-items:center}
+    .paper{width:min(100%,390px);aspect-ratio:4/5;background:#e9d9c8;border-radius:48% 48% 14px 14px;transform:rotate(3deg);display:grid;place-items:center;box-shadow:18px 20px 0 #e1d4c5}
+    .paper svg{width:82%;height:82%}
+    .scribble{position:absolute;right:0;bottom:28px;color:var(--accent);font-family:Georgia,serif;font-style:italic;font-size:1.2rem;transform:rotate(-9deg)}
+    section{padding:70px 0;border-top:1px solid var(--line)}
+    .section-kicker{color:var(--accent);font-size:.78rem;letter-spacing:.2em;font-weight:700}
+    h2{font-size:clamp(2rem,4vw,3rem);margin:8px 0 22px;letter-spacing:-.04em}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+    .about p{color:var(--muted);font-size:1.05rem;margin-top:0}
+    .note{background:#eee7dc;padding:28px;border-radius:18px}
+    .note strong{display:block;font-size:1.2rem;margin-bottom:8px}
+    footer{padding:28px 0 42px;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:20px}
+    @media(max-width:700px){nav{display:none}.hero{grid-template-columns:1fr;padding:55px 0 35px;gap:12px}.art{min-height:310px}.paper{width:270px}.about{grid-template-columns:1fr;gap:18px}section{padding:52px 0}footer{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">YU-CHING / NOTES</div>
+      <nav aria-label="主要導覽"><a href="#about">關於我</a><a href="#interest">我的興趣</a></nav>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="main-title" style="border:0">
+        <div>
+          <div class="eyebrow">HELLO, NICE TO MEET YOU</div>
+          <h1 id="main-title">陳鈺晴<span>。</span></h1>
+          <p class="intro">嗨！我是陳鈺晴，一個喜歡用畫筆記錄靈感、用自己的方式探索世界的人類。</p>
+          <span class="pill">人類 · HUMAN</span><span class="pill">興趣：畫畫</span>
+        </div>
+        <div class="art" role="img" aria-label="以畫筆和色彩為靈感的原創插畫">
+          <div class="paper">
+            <svg viewBox="0 0 320 390" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M70 280C35 220 75 115 145 91C215 67 280 132 266 211C252 290 139 337 70 280Z" fill="#D66D50"/>
+              <path d="M95 251C77 194 112 128 163 125C211 122 245 174 225 224C205 274 121 296 95 251Z" fill="#F1C99F"/>
+              <path d="M120 190C133 166 156 151 181 154" stroke="#38352F" stroke-width="7" stroke-linecap="round"/>
+              <path d="M129 220C155 239 185 235 203 214" stroke="#38352F" stroke-width="7" stroke-linecap="round"/>
+              <circle cx="143" cy="190" r="6" fill="#38352F"/><circle cx="194" cy="184" r="6" fill="#38352F"/>
+              <path d="M47 80L65 52L80 88L112 92L84 111L78 145L59 117L27 112L51 94Z" fill="#E6A84E"/>
+              <path d="M246 287L260 263L273 291L299 301L274 314L267 342L251 318L224 311Z" fill="#6D8270"/>
+              <path d="M102 55C130 35 151 32 173 43" stroke="#6D8270" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="scribble">make something lovely ✳</div>
+        </div>
+      </section>
+      <section id="about">
+        <div class="section-kicker">01 / ABOUT</div>
+        <div class="about">
+          <div><h2>關於我</h2><p>我是陳鈺晴。平凡地生活，也認真收集日常裡的小小靈感。希望透過創作，把腦海中的想法變成看得見的色彩。</p></div>
+          <div class="note"><strong>一點點關於我</strong>身份：人類<br>名字：陳鈺晴<br>喜歡做的事：畫畫、觀察生活、發現新點子</div>
+        </div>
+      </section>
+      <section id="interest">
+        <div class="section-kicker">02 / MY INTEREST</div>
+        <h2>把喜歡的事畫下來。</h2>
+        <p class="intro">畫畫是我的興趣。每一張畫都是一次小小的探索，讓想像力自由發揮。</p>
+      </section>
+    </main>
+    <footer><span>© <span id="year"></span> 陳鈺晴</span><span>Stay curious. Keep creating.</span></footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
