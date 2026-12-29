@@ -49,6 +49,9 @@
     footer{border-top:1px solid var(--line);padding:25px 0 38px;display:flex;justify-content:space-between;gap:15px;color:var(--muted);font-size:.84rem}
     .sparkle-cursor{position:fixed;left:0;top:0;z-index:20;pointer-events:none;font-size:18px;color:var(--pink-deep);opacity:0;transform:translate(-50%,-50%);transition:opacity .2s}
     .petal{position:fixed;pointer-events:none;z-index:30;font-size:16px;animation:pop .75s ease-out forwards}
+    /* Animista-style: slide-in-top */
+    .slide-in-top{animation:slide-in-top .8s cubic-bezier(.25,.46,.45,.94) both;animation-delay:.18s}
+    @keyframes slide-in-top{0%{transform:translateY(-1000px);opacity:0}100%{transform:translateY(0);opacity:1}}
     @keyframes float{0%,100%{translate:0 0}50%{translate:0 -12px}}
     @keyframes heartbeat{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
     @keyframes pop{0%{opacity:1;transform:translate(-50%,-50%) scale(.6) rotate(0)}100%{opacity:0;transform:translate(-50%,-95px) scale(1.35) rotate(25deg)}}
@@ -71,6 +74,7 @@
           <div class="tiny-label">✿ HELLO, NICE TO MEET YOU ✿</div>
           <h1>哈囉，我是<br>鈺晴<span class="heart">♡</span></h1>
           <p class="hero-copy">一個活潑又有點慢熟的女孩，喜歡把生活裡的小美好收藏起來，再用自己的方式加上一點可愛。</p>
+          <p class="slide-in-top" style="display:inline-block;margin:20px 0 0;padding:9px 17px;border-radius:14px;background:#fff3f5;color:#b8758b;font-weight:900;letter-spacing:.04em">☀️ 新的一天，新的希望 ♡</p>
           <div class="chips"><span class="chip">🌷 活潑</span><span class="chip">🎀 可愛</span><span class="chip">☁️ 慢熟</span></div>
         </div>
         <div class="hero-art" aria-label="薄荷綠底色的可愛手繪小角色插畫">
