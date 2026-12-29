@@ -3,84 +3,137 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f3ed">
-  <title>陳鈺晴｜個人介紹</title>
+  <meta name="theme-color" content="#f6f8ef">
+  <meta name="description" content="鈺晴的可愛小天地｜喜歡畫畫、動漫、音樂與生活裡的小小美好。">
+  <title>鈺晴的小宇宙 ♡ Yu-Ching</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <style>
-    :root{--paper:#f7f3ed;--ink:#25231f;--muted:#777168;--accent:#d66d50;--line:#ded8ce}
+    :root{--cream:#fbfaf4;--mint:#dcefe3;--mint-deep:#7fae94;--pink:#f7dce3;--pink-deep:#d98da4;--butter:#f8edc9;--ink:#39463e;--muted:#78847b;--white:#fffefa;--line:#e6eade;--shadow:0 18px 50px #78947d18}
     *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.7}
-    .wrap{width:min(1040px,calc(100% - 40px));margin:auto}
-    header{display:flex;justify-content:space-between;align-items:center;padding:26px 0;border-bottom:1px solid var(--line)}
-    .brand{font-weight:800;letter-spacing:.12em}
-    nav a{color:var(--muted);text-decoration:none;margin-left:24px;font-size:.92rem}
-    nav a:hover{color:var(--accent)}
-    .hero{min-height:74vh;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:48px;padding:70px 0}
-    .eyebrow{color:var(--accent);font-size:.82rem;letter-spacing:.22em;font-weight:700}
-    h1{font-size:clamp(3.2rem,8vw,6.6rem);line-height:1.08;letter-spacing:-.06em;margin:18px 0}
-    h1 span{color:var(--accent)}
-    .intro{font-size:1.12rem;color:var(--muted);max-width:480px}
-    .pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:7px 15px;margin:24px 8px 0 0;font-size:.88rem}
-    .art{position:relative;min-height:390px;display:grid;place-items:center}
-    .paper{width:min(100%,390px);aspect-ratio:4/5;background:#e9d9c8;border-radius:48% 48% 14px 14px;transform:rotate(3deg);display:grid;place-items:center;box-shadow:18px 20px 0 #e1d4c5}
-    .paper svg{width:82%;height:82%}
-    .scribble{position:absolute;right:0;bottom:28px;color:var(--accent);font-family:Georgia,serif;font-style:italic;font-size:1.2rem;transform:rotate(-9deg)}
-    section{padding:70px 0;border-top:1px solid var(--line)}
-    .section-kicker{color:var(--accent);font-size:.78rem;letter-spacing:.2em;font-weight:700}
-    h2{font-size:clamp(2rem,4vw,3rem);margin:8px 0 22px;letter-spacing:-.04em}
-    .about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
-    .about p{color:var(--muted);font-size:1.05rem;margin-top:0}
-    .note{background:#eee7dc;padding:28px;border-radius:18px}
-    .note strong{display:block;font-size:1.2rem;margin-bottom:8px}
-    footer{padding:28px 0 42px;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:20px}
-    @media(max-width:700px){nav{display:none}.hero{grid-template-columns:1fr;padding:55px 0 35px;gap:12px}.art{min-height:310px}.paper{width:270px}.about{grid-template-columns:1fr;gap:18px}section{padding:52px 0}footer{flex-direction:column}}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:"Nunito","Noto Sans TC",sans-serif;line-height:1.8;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.2;z-index:-1;background-image:radial-gradient(#b5cdb9 0.7px,transparent .7px);background-size:19px 19px}
+    a{color:inherit}
+    .wrap{width:min(1100px,calc(100% - 44px));margin:auto}
+    header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font-weight:900;letter-spacing:.08em;font-size:1.05rem}.brand span{color:var(--pink-deep)}
+    nav{display:flex;gap:30px}nav a{text-decoration:none;color:var(--muted);font-size:.92rem;font-weight:700;transition:.2s}nav a:hover{color:var(--pink-deep)}
+    .hero{min-height:650px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px;padding:75px 0 90px;position:relative}
+    .tiny-label{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;background:var(--mint);border-radius:99px;color:#557d65;font-size:.78rem;font-weight:900;letter-spacing:.12em}
+    h1{font-size:clamp(3.6rem,8vw,6.7rem);line-height:1.08;letter-spacing:-.07em;margin:24px 0 15px;font-weight:900}
+    h1 .heart{color:var(--pink-deep);display:inline-block;animation:heartbeat 2s ease-in-out infinite}
+    .hero-copy{font-size:1.1rem;color:var(--muted);max-width:490px;margin:0}
+    .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:27px}.chip{padding:7px 14px;border:1px solid #dce8dc;border-radius:99px;background:#fffefa;color:#698473;font-size:.85rem;font-weight:800}
+    .hero-art{min-height:440px;position:relative;display:grid;place-items:center}
+    .blob{width:min(390px,85%);aspect-ratio:1;background:var(--mint);border-radius:42% 58% 61% 39% / 44% 43% 57% 56%;position:relative;display:grid;place-items:center;transform:rotate(-5deg);box-shadow:var(--shadow);animation:float 6s ease-in-out infinite}
+    .character{width:70%;height:auto;filter:drop-shadow(0 12px 10px #67856a18)}
+    .sticker{position:absolute;display:grid;place-items:center;border-radius:22px;background:var(--white);box-shadow:var(--shadow);font-size:2rem;width:66px;height:66px;animation:float 5s ease-in-out infinite}
+    .sticker.one{top:32px;left:5%;transform:rotate(-12deg)}.sticker.two{right:3%;top:85px;animation-delay:-2s;transform:rotate(10deg)}.sticker.three{bottom:28px;left:12%;animation-delay:-1s;transform:rotate(8deg)}
+    .hand-note{position:absolute;right:2%;bottom:48px;color:var(--pink-deep);font-weight:900;transform:rotate(-8deg)}
+    section{padding:82px 0;border-top:1px dashed #dce5d9}
+    .section-head{margin-bottom:34px}.kicker{font-size:.75rem;letter-spacing:.2em;color:var(--pink-deep);font-weight:900}.section-head h2{font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.05em;margin:5px 0 0}.section-head p{color:var(--muted);margin:8px 0 0}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+    .about-text,.profile-card,.interest-card{background:var(--white);border:1px solid var(--line);border-radius:28px;padding:30px;box-shadow:var(--shadow)}
+    .about-text p{color:var(--muted);margin:0;font-size:1.03rem}
+    .profile-card{background:linear-gradient(145deg,#fffefa,#f1f8ef)}
+    .profile-card h3{margin:0 0 14px;font-size:1.2rem}.profile-row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed #dce5d9}.profile-row:last-child{border:0}.profile-row span:first-child{color:var(--muted)}.profile-row strong{font-weight:800;text-align:right}
+    .personality{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.personality span{background:var(--pink);color:#9c6477;padding:6px 13px;border-radius:99px;font-size:.85rem;font-weight:800}
+    .interest-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .interest-card{padding:23px 18px;text-align:center;transition:transform .25s,box-shadow .25s}.interest-card:hover{transform:translateY(-7px) rotate(-1deg);box-shadow:0 22px 45px #78947d25}
+    .interest-card .emoji{font-size:2.3rem;display:block;margin-bottom:8px}.interest-card h3{font-size:1rem;margin:0}.interest-card p{font-size:.8rem;color:var(--muted);margin:3px 0 0}
+    .interest-card:nth-child(4n+1){background:#f3f8ef}.interest-card:nth-child(4n+2){background:#fff3f5}.interest-card:nth-child(4n+3){background:#fff9e8}.interest-card:nth-child(4n){background:#f1f5fb}
+    .closing{background:linear-gradient(120deg,#e5f2e7,#fff0f3);border:0;border-radius:34px;padding:48px 28px;text-align:center;margin:20px 0 75px;position:relative;overflow:hidden}
+    .closing .big-heart{font-size:2rem}.closing h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:5px 0}.closing p{color:var(--muted);margin:0}
+    footer{border-top:1px solid var(--line);padding:25px 0 38px;display:flex;justify-content:space-between;gap:15px;color:var(--muted);font-size:.84rem}
+    .sparkle-cursor{position:fixed;left:0;top:0;z-index:20;pointer-events:none;font-size:18px;color:var(--pink-deep);opacity:0;transform:translate(-50%,-50%);transition:opacity .2s}
+    .petal{position:fixed;pointer-events:none;z-index:30;font-size:16px;animation:pop .75s ease-out forwards}
+    @keyframes float{0%,100%{translate:0 0}50%{translate:0 -12px}}
+    @keyframes heartbeat{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+    @keyframes pop{0%{opacity:1;transform:translate(-50%,-50%) scale(.6) rotate(0)}100%{opacity:0;transform:translate(-50%,-95px) scale(1.35) rotate(25deg)}}
+    @media(hover:hover) and (pointer:fine){body{cursor:default}.sparkle-cursor{opacity:.85}}
+    @media(max-width:760px){.wrap{width:min(100% - 32px,560px)}header{height:70px}nav{gap:14px}nav a{font-size:.8rem}.hero{grid-template-columns:1fr;padding:60px 0 55px;gap:10px;min-height:auto}.hero-art{min-height:350px}.blob{width:290px}.sticker{width:54px;height:54px;font-size:1.6rem}.hand-note{bottom:18px}section{padding:62px 0}.about-grid{grid-template-columns:1fr}.interest-grid{grid-template-columns:repeat(2,1fr)}.closing{margin-bottom:55px}footer{flex-direction:column}}
+    @media(max-width:390px){nav{gap:9px}nav a{font-size:.74rem}.interest-card{padding:18px 10px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.sparkle-cursor{display:none}}
   </style>
 </head>
 <body>
+  <div class="sparkle-cursor" id="cursor">✦</div>
   <div class="wrap">
     <header>
-      <div class="brand">YU-CHING / NOTES</div>
-      <nav aria-label="主要導覽"><a href="#about">關於我</a><a href="#interest">我的興趣</a></nav>
+      <a class="brand" href="#top" style="text-decoration:none">YU-CHING <span>♡</span> MY LITTLE WORLD</a>
+      <nav aria-label="主要導覽"><a href="#about">關於鈺晴</a><a href="#likes">喜歡的事</a></nav>
     </header>
-    <main>
-      <section class="hero" aria-labelledby="main-title" style="border:0">
+    <main id="top">
+      <div class="hero">
         <div>
-          <div class="eyebrow">HELLO, NICE TO MEET YOU</div>
-          <h1 id="main-title">陳鈺晴<span>。</span></h1>
-          <p class="intro">嗨！我是陳鈺晴，一個喜歡用畫筆記錄靈感、用自己的方式探索世界的人類。</p>
-          <span class="pill">人類 · HUMAN</span><span class="pill">興趣：畫畫</span>
+          <div class="tiny-label">✿ HELLO, NICE TO MEET YOU ✿</div>
+          <h1>哈囉，我是<br>鈺晴<span class="heart">♡</span></h1>
+          <p class="hero-copy">一個活潑又有點慢熟的女孩，喜歡把生活裡的小美好收藏起來，再用自己的方式加上一點可愛。</p>
+          <div class="chips"><span class="chip">🌷 活潑</span><span class="chip">🎀 可愛</span><span class="chip">☁️ 慢熟</span></div>
         </div>
-        <div class="art" role="img" aria-label="以畫筆和色彩為靈感的原創插畫">
-          <div class="paper">
-            <svg viewBox="0 0 320 390" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M70 280C35 220 75 115 145 91C215 67 280 132 266 211C252 290 139 337 70 280Z" fill="#D66D50"/>
-              <path d="M95 251C77 194 112 128 163 125C211 122 245 174 225 224C205 274 121 296 95 251Z" fill="#F1C99F"/>
-              <path d="M120 190C133 166 156 151 181 154" stroke="#38352F" stroke-width="7" stroke-linecap="round"/>
-              <path d="M129 220C155 239 185 235 203 214" stroke="#38352F" stroke-width="7" stroke-linecap="round"/>
-              <circle cx="143" cy="190" r="6" fill="#38352F"/><circle cx="194" cy="184" r="6" fill="#38352F"/>
-              <path d="M47 80L65 52L80 88L112 92L84 111L78 145L59 117L27 112L51 94Z" fill="#E6A84E"/>
-              <path d="M246 287L260 263L273 291L299 301L274 314L267 342L251 318L224 311Z" fill="#6D8270"/>
-              <path d="M102 55C130 35 151 32 173 43" stroke="#6D8270" stroke-width="5" stroke-linecap="round"/>
+        <div class="hero-art" aria-label="薄荷綠底色的可愛手繪小角色插畫">
+          <div class="blob">
+            <svg class="character" viewBox="0 0 320 340" role="img" aria-label="微笑的可愛小花角色">
+              <path d="M160 65c19-43 68-29 63 12 43-14 65 31 31 59 39 29 16 74-28 66 5 45-44 62-66 26-22 36-71 19-66-26-44 8-67-37-28-66-34-28-12-73 31-59-5-41 44-55 63-12Z" fill="#fff8e8"/>
+              <circle cx="160" cy="170" r="78" fill="#f8dfe5"/>
+              <circle cx="132" cy="164" r="7" fill="#53675a"/><circle cx="188" cy="164" r="7" fill="#53675a"/>
+              <path d="M145 188q15 16 30 0" stroke="#53675a" stroke-width="6" stroke-linecap="round" fill="none"/>
+              <ellipse cx="111" cy="185" rx="15" ry="8" fill="#efb4c4"/><ellipse cx="209" cy="185" rx="15" ry="8" fill="#efb4c4"/>
+              <path d="M160 91c-8-26-40-25-42 0 17-5 30 1 42 13 12-12 25-18 42-13-2-25-34-26-42 0Z" fill="#d98da4"/>
+              <path d="M103 270q57 34 114 0" stroke="#7fae94" stroke-width="12" stroke-linecap="round" fill="none"/>
+              <path d="M70 115l8-17 8 17 18 8-18 8-8 18-8-18-18-8Z" fill="#f3d98f"/>
+              <path d="M246 245l6-13 6 13 13 6-13 6-6 13-6-13-13-6Z" fill="#d98da4"/>
             </svg>
           </div>
-          <div class="scribble">make something lovely ✳</div>
+          <span class="sticker one">🎀</span><span class="sticker two">⭐</span><span class="sticker three">🌼</span>
+          <div class="hand-note">stay sweet & curious ♡</div>
         </div>
-      </section>
+      </div>
+
       <section id="about">
-        <div class="section-kicker">01 / ABOUT</div>
-        <div class="about">
-          <div><h2>關於我</h2><p>我是陳鈺晴。平凡地生活，也認真收集日常裡的小小靈感。希望透過創作，把腦海中的想法變成看得見的色彩。</p></div>
-          <div class="note"><strong>一點點關於我</strong>身份：人類<br>名字：陳鈺晴<br>喜歡做的事：畫畫、觀察生活、發現新點子</div>
+        <div class="section-head"><div class="kicker">01 / ABOUT ME</div><h2>關於鈺晴的小檔案</h2><p>一點點認識我，歡迎來到我的小宇宙！</p></div>
+        <div class="about-grid">
+          <div class="about-text"><p>嗨嗨！我是鈺晴 ♡ 我喜歡畫畫，也喜歡探索各種有趣的新事物。剛開始可能有一點慢熟，但熟悉之後就會發現我活潑、可愛的一面！平常喜歡用拍照和閱讀收藏靈感，也想把每一天變成值得紀念的小故事。</p>
+            <div class="personality"><span>☀️ 活潑</span><span>୨୧ 可愛</span><span>☁️ 慢熟</span></div>
+          </div>
+          <div class="profile-card"><h3>🎀 MY PROFILE</h3>
+            <div class="profile-row"><span>名字</span><strong>鈺晴</strong></div>
+            <div class="profile-row"><span>身份</span><strong>人類 ♡</strong></div>
+            <div class="profile-row"><span>最喜歡</span><strong>畫畫與探索生活</strong></div>
+            <div class="profile-row"><span>個性</span><strong>活潑・可愛・慢熟</strong></div>
+          </div>
         </div>
       </section>
-      <section id="interest">
-        <div class="section-kicker">02 / MY INTEREST</div>
-        <h2>把喜歡的事畫下來。</h2>
-        <p class="intro">畫畫是我的興趣。每一張畫都是一次小小的探索，讓想像力自由發揮。</p>
+
+      <section id="likes">
+        <div class="section-head"><div class="kicker">02 / THINGS I LOVE</div><h2>我的快樂收藏 ♡</h2><p>喜歡的事情，就是日常裡的小小魔法。</p></div>
+        <div class="interest-grid">
+          <article class="interest-card"><span class="emoji">🎨</span><h3>畫畫</h3><p>把腦袋裡的想像畫出來</p></article>
+          <article class="interest-card"><span class="emoji">🎧</span><h3>音樂</h3><p>讓喜歡的旋律陪伴日常</p></article>
+          <article class="interest-card"><span class="emoji">🌸</span><h3>動漫</h3><p>走進有趣的故事世界</p></article>
+          <article class="interest-card"><span class="emoji">📷</span><h3>拍照</h3><p>收藏生活裡的可愛瞬間</p></article>
+          <article class="interest-card"><span class="emoji">📚</span><h3>看書</h3><p>在文字裡遇見新世界</p></article>
+          <article class="interest-card"><span class="emoji">✈️</span><h3>旅行</h3><p>去看看不同的風景</p></article>
+          <article class="interest-card"><span class="emoji">🧵</span><h3>手作</h3><p>親手做出喜歡的小東西</p></article>
+        </div>
       </section>
+
+      <div class="closing"><div class="big-heart">🌷 ♡ 🌷</div><h2>把平凡的日子，過得可可愛愛。</h2><p>Thanks for visiting my little world!</p></div>
     </main>
-    <footer><span>© <span id="year"></span> 陳鈺晴</span><span>Stay curious. Keep creating.</span></footer>
+    <footer><span>© <span id="year"></span> 鈺晴的小宇宙</span><span>Made with love, bows & little stars ✦</span></footer>
   </div>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const cursor = document.getElementById('cursor');
+    window.addEventListener('pointermove', e => { cursor.style.left = e.clientX + 'px'; cursor.style.top = e.clientY + 'px'; });
+    document.addEventListener('pointerdown', e => {
+      if (e.pointerType === 'touch' || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const el = document.createElement('span'); el.className = 'petal'; el.textContent = ['♡','✦','✿','୨୧'][Math.floor(Math.random()*4)];
+      el.style.left = e.clientX + 'px'; el.style.top = e.clientY + 'px'; document.body.appendChild(el);
+      setTimeout(() => el.remove(), 800);
+    });
+  </script>
 </body>
 </html>
